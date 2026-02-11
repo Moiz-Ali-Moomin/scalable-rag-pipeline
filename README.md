@@ -310,7 +310,7 @@ The system uses aggressive scaling policies to minimize costs:
 2.  Commit your changes.
 3.  Run tests (`make test`).
 4.  Push to the branch.
-5.  Open a Pull Request.
+5.  Open a Pull Requests.
 
 ---
 
